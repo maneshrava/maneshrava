@@ -1,7 +1,7 @@
 <div align="center">
  
 <a href="https://github.com/maneshrava">
-  <img src="./assets/hero-terminal.svg" width="100%" alt="Shravani Mane — terminal profile: B.Tech CSE student, cybersecurity, AI/ML"/>
+  <img src="./assets/hero-terminal.svg" width="100%" alt="Shravani Mane — terminal profile: B.Tech CSE student, data science, ML engineering"/>
 </a>
  
 <br/>
@@ -33,7 +33,11 @@
 ```yaml
 name: Shravani Mane
 role: B.Tech Computer Science Student
-focus: [Java, DSA, Data Science, Machine Learning, Cybersecurity]
+focus: [Data Science, Machine Learning Engineering]
+completed: Data Science & Analytics
+learning: DSA in Java
+next: ML Engineering
+foundations: [Networking, Cryptography]
 goal: Land a great internship, ship real projects, contribute to open source
 ```
  
@@ -55,8 +59,7 @@ goal: Land a great internship, ship real projects, contribute to open source
 <a href="https://scikit-learn.org"><img src="https://img.shields.io/badge/scikit--learn-0F172A?style=flat-square&logo=scikitlearn&logoColor=7DD3FC&labelColor=020617" alt="scikit-learn"/></a>
 <a href="https://pandas.pydata.org"><img src="https://img.shields.io/badge/Pandas-0F172A?style=flat-square&logo=pandas&logoColor=7DD3FC&labelColor=020617" alt="Pandas"/></a>
 <a href="https://numpy.org"><img src="https://img.shields.io/badge/NumPy-0F172A?style=flat-square&logo=numpy&logoColor=7DD3FC&labelColor=020617" alt="NumPy"/></a>
-<a href="https://suricata.io"><img src="https://img.shields.io/badge/Suricata-0F172A?style=flat-square&labelColor=020617" alt="Suricata"/></a>
-<a href="https://wazuh.com"><img src="https://img.shields.io/badge/Wazuh-0F172A?style=flat-square&logoColor=7DD3FC&labelColor=020617" alt="Wazuh"/></a>
+<a href="https://jupyter.org"><img src="https://img.shields.io/badge/Jupyter-0F172A?style=flat-square&logo=jupyter&logoColor=7DD3FC&labelColor=020617" alt="Jupyter"/></a>
 <a href="https://git-scm.com"><img src="https://img.shields.io/badge/Git-0F172A?style=flat-square&logo=git&logoColor=7DD3FC&labelColor=020617" alt="Git"/></a>
  
 </div>
@@ -108,7 +111,7 @@ goal: Land a great internship, ship real projects, contribute to open source
   <img src="./assets/project-future-card.svg" width="100%" alt="Project 04 — Future projects. Browse all repositories on GitHub"/>
 </a>
  
-<p>New ideas in ML, cybersecurity and full-stack development are on the way. This grid grows as projects ship.</p>
+<p>New ideas in data science, ML and full-stack development are on the way. This grid grows as projects ship.</p>
  
 <p><a href="https://github.com/maneshrava?tab=repositories"><img src="https://img.shields.io/badge/All%20Repositories-0F172A?style=flat-square&logo=github&logoColor=7DD3FC&labelColor=020617&color=1E3A8A" alt="All Repositories"/></a></p>
  
