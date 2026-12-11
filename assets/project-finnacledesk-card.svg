@@ -1,0 +1,32 @@
+<svg width="780" height="240" viewBox="0 0 780 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bga" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#020617"/>
+    </linearGradient>
+    <linearGradient id="sta" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#1E3A8A" stop-opacity="0.15"/>
+    </linearGradient>
+    <radialGradient id="gla" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="780" height="240" rx="18" fill="url(#bga)"/>
+  <clipPath id="cpa"><rect width="780" height="240" rx="18"/></clipPath>
+  <circle cx="700" cy="40" r="110" fill="url(#gla)" clip-path="url(#cpa)">
+    <animate attributeName="opacity" values="0.6;1;0.6" dur="5s" repeatCount="indefinite"/>
+  </circle>
+  <rect x="14" y="14" width="752" height="212" rx="14" fill="white" opacity="0.04" stroke="url(#sta)" stroke-dasharray="6 6"/>
+  <text x="36" y="50" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#3B82F6">PROJECT 01</text>
+  <text x="36" y="84" font-family="Verdana, sans-serif" font-size="26" font-weight="700" fill="#E0F2FE">FinnacleDesk</text>
+  <text x="36" y="110" font-family="Verdana, sans-serif" font-size="14" fill="#93C5FD">AI-powered finance help desk</text>
+  <text x="36" y="140" font-family="Verdana, sans-serif" font-size="12.5" fill="#94A3B8">RAG answers with rule-ID citations, MCP tools, receipt reading and signed approvals.</text>
+  
+  <rect x="36" y="152" width="48" height="28" rx="14" fill="#0F172A" stroke="#1E3A8A"/><text x="60.0" y="170.5" text-anchor="middle" font-family="Verdana, sans-serif" font-size="12" fill="#7DD3FC">RAG</text>
+  <rect x="94" y="152" width="48" height="28" rx="14" fill="#0F172A" stroke="#1E3A8A"/><text x="118.0" y="170.5" text-anchor="middle" font-family="Verdana, sans-serif" font-size="12" fill="#7DD3FC">MCP</text>
+  <rect x="152" y="152" width="122" height="28" rx="14" fill="#0F172A" stroke="#1E3A8A"/><text x="213.0" y="170.5" text-anchor="middle" font-family="Verdana, sans-serif" font-size="12" fill="#7DD3FC">Gemini Vision</text>
+  <rect x="284" y="152" width="55" height="28" rx="14" fill="#0F172A" stroke="#1E3A8A"/><text x="311.5" y="170.5" text-anchor="middle" font-family="Verdana, sans-serif" font-size="12" fill="#7DD3FC">HMAC</text>
+  <text x="36" y="208" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#38BDF8">&gt; 14 record/replay eval scenarios</text>
+</svg>
