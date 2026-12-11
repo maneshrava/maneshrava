@@ -1,7 +1,7 @@
 <div align="center">
  
 <a href="https://github.com/maneshrava">
-  <img src="./assets/hero-banner.svg" width="100%" alt="Shravani Mane — B.Tech CSE student, cybersecurity, AI/ML"/>
+  <img src="./assets/hero-terminal.svg" width="100%" alt="Shravani Mane — terminal profile: B.Tech CSE student, cybersecurity, AI/ML"/>
 </a>
  
 <br/>
