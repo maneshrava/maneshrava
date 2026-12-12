@@ -107,14 +107,29 @@ goal: Land a great internship, ship real projects, contribute to open source
 </td>
 <td width="50%" valign="top">
  
+<a href="https://movie-recommender-system-ddvxaa5zzfqhtyi8whzihf.streamlit.app/">
+  <img src="./assets/project-cinescope-card.svg" width="100%" alt="Project 04 — CineScope, a movie recommendation system built with the MovieLens 20M dataset. View live demo"/>
+</a>
+ 
+<p><b>CineScope</b> is a movie recommendation system built on the MovieLens 20M dataset. It combines item-based collaborative filtering with cosine similarity, NumPy matrix factorization trained with mini-batch SGD, and a regularized User-Movie Bias model. RMSE and MAE are used for model evaluation, with results delivered through a six-page Streamlit application.</p>
+ 
+<p><a href="https://github.com/maneshrava/movie-recommender-system"><img src="https://img.shields.io/badge/GitHub%20Repository-0F172A?style=flat-square&logo=github&logoColor=7DD3FC&labelColor=020617&color=1E3A8A" alt="GitHub Repository"/></a> <a href="https://movie-recommender-system-ddvxaa5zzfqhtyi8whzihf.streamlit.app/"><img src="https://img.shields.io/badge/Live%20Demo-0F172A?style=flat-square&logo=streamlit&logoColor=7DD3FC&labelColor=020617&color=1E3A8A" alt="Live Demo"/></a></p>
+ 
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+ 
 <a href="https://github.com/maneshrava?tab=repositories">
-  <img src="./assets/project-future-card.svg" width="100%" alt="Project 04 — Future projects. Browse all repositories on GitHub"/>
+  <img src="./assets/project-future-card.svg" width="100%" alt="Project 05 — Future projects. Browse all repositories on GitHub"/>
 </a>
  
 <p>New ideas in data science, ML and full-stack development are on the way. This grid grows as projects ship.</p>
  
 <p><a href="https://github.com/maneshrava?tab=repositories"><img src="https://img.shields.io/badge/All%20Repositories-0F172A?style=flat-square&logo=github&logoColor=7DD3FC&labelColor=020617&color=1E3A8A" alt="All Repositories"/></a></p>
  
+</td>
+<td width="50%" valign="top">
 </td>
 </tr>
 </table>
@@ -166,4 +181,3 @@ goal: Land a great internship, ship real projects, contribute to open source
 <br/>
  
 <img src="./assets/footer-wave.svg" width="100%" alt="footer"/>
- 
