@@ -156,9 +156,9 @@ goal: Land a great internship, ship real projects, contribute to open source
 <a href="https://github.com/maneshrava"><img src="https://github-readme-streak-stats.herokuapp.com/?user=maneshrava&hide_border=true&background=020617&stroke=1E3A8A&ring=38BDF8&fire=3B82F6&currStreakLabel=7DD3FC&sideLabels=E0F2FE&dates=64748B" width="49%" alt="GitHub streak"/></a>
  
 <a href="https://github.com/maneshrava?tab=repositories"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=maneshrava&layout=compact&hide_border=true&bg_color=020617&title_color=7DD3FC&text_color=E0F2FE&border_color=1E3A8A" width="49%" alt="Top languages"/></a>
-<a href="https://github.com/maneshrava"><img src="https://github-readme-activity-graph.vercel.app/graph?username=maneshrava&bg_color=020617&color=7DD3FC&line=3B82F6&point=E0F2FE&area=true&area_color=1E3A8A&hide_border=true" width="49%" alt="Activity graph"/></a>
+<a href="https://github.com/maneshrava"><img src="./assets/activity-graph.svg" width="49%" alt="Activity graph"/></a>
  
-<a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=maneshrava&theme=algolia&no-frame=true&no-bg=true&margin-w=8&column=7" width="100%" alt="Trophies"/></a>
+<a href="https://github.com/maneshrava?tab=repositories"><img src="./assets/trophies.svg" width="100%" alt="Trophies"/></a>
  
 </div>
  
