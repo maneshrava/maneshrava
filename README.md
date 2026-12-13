@@ -117,6 +117,21 @@ goal: Land a great internship, ship real projects, contribute to open source
  
 </td>
 </tr>
+src="https://img.shields.io/badge/Live%20Demo-0F172A?style=flat-square&logo=streamlit&logoColor=7DD3FC&labelColor=020617&color=1E3A8A" alt="Live Demo"/></a>
+
+</td> </tr>
+
+<tr> <td width="50%" valign="top">
+
+<a href="https://github.com/maneshrava/FraudSentinel">   <img src="./assets/project-fraudsentinel-card.svg" width="100%" alt="Project 05 — FraudSentinel"/> </a>
+
+FraudSentinel — End-to-End Credit Card Fraud Detection & Intelligence Platform
+
+A machine learning research and full-stack application for highly imbalanced fraud detection. Features group-safe evaluation, calibrated Balanced Histogram-based Gradient Boosting, a reusable inference pipeline, FastAPI backend, SQLite persistence, and an interactive React dashboard with live model-powered transaction simulation.
+
+The project includes 12 research notebooks, nested evaluation, model analysis, automated tests and technical documentation. The operating threshold remains pending validation; the system is intended for research and demonstration, not production deployment.
+
+<a href="https://github.com/maneshrava/FraudSentinel"><img src="https://img.shields.io/badge/View%20Repository-0F172A?style=flat-square&logo=github&logoColor=7DD3FC&labelColor=020617&color=1E3A8A" alt="View FraudSentinel Repository"/></a>
 <tr>
 <td width="50%" valign="top">
  
